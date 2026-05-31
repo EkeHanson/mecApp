@@ -11,6 +11,24 @@
   ],
   "routes": [
     {
+      "src": "/assets/.*",
+      "headers": {
+        "Cache-Control": "public, immutable, max-age=31536000"
+      },
+      "dest": "/assets/$1"
+    },
+    {
+      "src": "/index.html",
+      "headers": {
+        "Cache-Control": "public, no-cache, must-revalidate"
+      },
+      "dest": "/index.html"
+    },
+    {
+      "src": "/.*\\.(js|css|png|jpg|jpeg|gif|svg|ico|webp|woff|woff2|ttf|eot)$",
+      "dest": "/$1"
+    },
+    {
       "src": "/(.*)",
       "dest": "/index.html"
     }

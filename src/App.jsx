@@ -9,6 +9,7 @@ import HowItWorksPage from './pages/HowItWorksPage'
 import TrustPage from './pages/TrustPage'
 import MechanicPage from './pages/MechanicPage'
 import ContactPage from './pages/ContactPage'
+import NotFound from './pages/NotFound'
 
 export default function App(){
   return (
@@ -23,7 +24,7 @@ export default function App(){
             <Route path="/trust" element={<TrustPage />} />
             <Route path="/mechanics" element={<MechanicPage />} />
             <Route path="/contact" element={<ContactPage />} />
-            <Route path="*" element={<LandingPage />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
           <Footer />
         </div>
